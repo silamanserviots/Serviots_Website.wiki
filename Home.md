@@ -1,6 +1,6 @@
 Welcome to the Serviots_Website wiki! 
 
-**Serviots Technology Private Limited** is a global software development company, headquartered in Dubai and has a branch in Ahmedabad, Gujarat. We, Serviots believe Vision Meets Innovation. Serviots is ready to make all your dreams a reality. Serviots have expertise in Software Development, DevOps, Business Consulting, Cloud Computing, IT Consulting, IoT Solutions, Quality Assurance (QA), and Testing. 
+**Serviots Technology Private Limited** is a global software development company, headquartered in Dubai and has an office in Ahmedabad, Gujarat. We, Serviots believe **Vision Meets Innovation**. Serviots is ready to make all your dreams a reality. Serviots have expertise in Software Development, DevOps, Business Consulting, Cloud Computing, IT Consulting, IoT Solutions, Quality Assurance (QA), and Testing. 
 
 We empower businesses with seamless software solutions for digital transformation. At Serviots, we do three things: Innovate, Develop and Repeat. We are your one-stop shop for all your development needs.
 
