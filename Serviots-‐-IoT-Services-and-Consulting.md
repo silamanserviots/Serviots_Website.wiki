@@ -1,6 +1,6 @@
 ![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
 
-Serviots is a client centric and agile software development company specializing in a broad range of technology solutions. Serviots have expertise in Software Development, DevOps, Business Consulting, Cloud Computing, Quality Assurance (QA) and Testing. We, Serviots Technology, help you to connect your physical devices to the internet, live in an innovative and connected world, and have easy access to data and information. We build IoT solutions to help businesses gain real-time insights from tons of data (to make informed decisions), streamline operations, and create compelling new services.
+**Serviots** is a client centric and agile software development company specializing in a broad range of technology solutions. Serviots have expertise in Software Development, DevOps, Business Consulting, Cloud Computing, Quality Assurance (QA) and Testing. We, Serviots Technology, help you to connect your physical devices to the internet, live in an innovative and connected world, and have easy access to data and information. We build IoT solutions to help businesses gain real-time insights from tons of data (to make informed decisions), streamline operations, and create compelling new services.
 
 **WHY IoT Services and Consulting?**
 
