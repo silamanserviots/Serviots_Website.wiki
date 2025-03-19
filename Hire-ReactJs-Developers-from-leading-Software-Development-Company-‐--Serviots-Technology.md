@@ -20,4 +20,4 @@ Serviots provides the top 3.5% of programmers to help you build quality-driven a
 6. **Flexibility so you hire as you need or project requirements**
 7. **We work on a single project at a time so we stay focused on your project**
 
-To learn more about us, please click [Serviots](https://www.serviots.com/hire-reactjs-developers)
+To learn more about hiring process, please click [Serviots](https://www.serviots.com/hire-reactjs-developers)
