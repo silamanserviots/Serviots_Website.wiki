@@ -2,7 +2,7 @@
 
 **Serviots** is a client-centric and agile software development company specializing in a broad range of technology solutions. Serviots have expertise in Software Development, DevOps, Business Consulting, Cloud Computing, Quality Assurance (QA) and Testing.
 
-**Are you searching for vetted WordPress developers for hire?** 
+**Are you searching for vetted WordPress Developers for hire?** 
 
 We, **Serviots Technology Private Limited**, are a leading WordPress Development company, providing professional WordPress developers to help you build your content management system and website of your choice.
 
