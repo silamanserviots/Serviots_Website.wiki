@@ -1,6 +1,6 @@
 ![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
 
-**Serviots **is a client-centric and agile software development company specializing in a broad range of technology solutions. Serviots have expertise in Software Development, DevOps, Business Consulting, Cloud Computing, Quality Assurance (QA) and Testing.
+**Serviots** is a client-centric and agile software development company specializing in a broad range of technology solutions. Serviots have expertise in Software Development, DevOps, Business Consulting, Cloud Computing, Quality Assurance (QA) and Testing.
 
 **Sourcing and screening are good options if you are an expert, but can be exhausting for some. Why not hire fast and on-budget React Native developers?**
 
@@ -32,3 +32,5 @@ Hire dedicated engineers to fasten your on-going React Native application develo
 
 3. **Full-time Contract**
 Build large scale applications by hiring top notch React Native developers. They are trained to deliver best epic apps.
+
+To know more about hiring process, click [Serviots](https://www.serviots.com/hire-react-native-developers)
