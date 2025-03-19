@@ -1,4 +1,4 @@
-Serviots Technology - A global leading Web Development company, focuses on creating powerful and scalable web apps with modern web frameworks and tech stacks. 
+Serviots Technology - A global leading Web Development company, focuses on creating powerful and scalable web apps with modern web frameworks and tech stacks. Serviots is a client centric and agile software development company specializing in a broad range of technology solutions. Serviots have expertise in Software Development, DevOps, Business Consulting, Cloud Computing, Quality Assurance (QA) and Testing.
 
 **How do Business Benefits of Hiring a Web App Development Company?**
 
