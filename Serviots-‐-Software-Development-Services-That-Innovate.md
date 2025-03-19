@@ -1,3 +1,5 @@
+![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
+
 **Serviots** is a client-centric and agile software development company specializing in a broad range of technology solutions. Serviots have expertise in Software Development, DevOps, Business Consulting, IT Consulting, IoT Solution, Cloud Computing, Quality Assurance (QA), and Testing.
 
 As modern businesses and enterprises need a variety of applications to carry out their daily tasks and operations, Serviots provides reliable and cost-effective custom software solutions tailored to specific business needs. 
