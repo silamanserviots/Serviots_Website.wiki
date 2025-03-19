@@ -1,3 +1,5 @@
+![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
+
 A simplified product engineering is key to IT operations transformation. DevOps strategizes software delivery, boosting 200x faster lead times and reducing downtime by 80% and 38x in product deployment pace. Serviots has an expertise team in the field of DevOps and Solution Consultation that helps businesses achieve greater agility with reliable DevOps consulting services.
 
 **What are DevOps Services?**
