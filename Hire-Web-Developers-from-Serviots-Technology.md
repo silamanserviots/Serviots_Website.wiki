@@ -19,7 +19,7 @@ Serviots is dedicated to excellence. Your project success is our commitment. Hen
 
 **Hire Web Application Developers for Projects of All Sizes**
 
-**Do you want to hire website developers to build a blogging site, eCommerce portal, or enterprise-grade website? **
+**Do you want to hire website developers to build a blogging site, eCommerce portal, or enterprise-grade website?**
 
 We have an extensive team of web developers who can handle all hassles with ease. We are experts in custom web development and deliver projects that effectively contribute to achieving your goal.
 
