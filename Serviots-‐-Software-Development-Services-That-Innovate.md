@@ -9,7 +9,7 @@ With global spending on IT software reaching 1.1 trillion dollars worldwide, mor
 1) **Better Innovation:**
 Innovation is the need of the hour, and software development companies help you create unique products that separate you from your competitors.
 
-2)** Access to Latest Technologies:**
+2) **Access to Latest Technologies:**
 Companies providing software development services have better resources, which include cutting-edge technologies and techniques.
 
 3) **Faster Time-to-Market:**
