@@ -2,7 +2,7 @@
 
 Serviots is a client-centric and agile software development company specializing in a broad range of technology solutions. Serviots have expertise in Software Development, DevOps, Business Consulting, Cloud Computing, Quality Assurance (QA) and Testing.
 
-Hire React Developers from a leading software development company and leverage the real-time speed, agility, and scalability to create your dream projects.
+Hire ReactJs Developers from a leading software development company and leverage the real-time speed, agility, and scalability to create your dream projects.
 
 **Benefits of Hiring React Developers From Serviots**
 
