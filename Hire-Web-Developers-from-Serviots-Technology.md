@@ -1,6 +1,6 @@
 ![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
 
-Serviots is a client centric and agile software development company specializing in a broad range of technology solutions. Serviots have expertise in Software Development, DevOps, Business Consulting, Cloud Computing, Quality Assurance (QA) and Testing.
+**Serviots **is a client centric and agile software development company specializing in a broad range of technology solutions. Serviots have expertise in Software Development, DevOps, Business Consulting, Cloud Computing, Quality Assurance (QA) and Testing.
 
 **Hire Web Developers**
 We are a leading web development company offering professional web developers for hire who deliver excellence. We have a talented pool of developers who visualize your idea into action. We have a web development team with capabilities to serve your needs, irrespective of your industry verticals.
