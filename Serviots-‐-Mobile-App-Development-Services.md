@@ -1,6 +1,6 @@
-https://www.serviots.com/Whitelogo.svg 
+![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
 
-Serviots is a client centric and agile software development company specializing in a broad range of technology solutions. Serviots have expertise in Software Development, DevOps, Business Consulting, Cloud Computing, Quality Assurance (QA) and Testing. These days, Mobile apps are critical for modern businesses. Serviots Technology Private Limited, a globally leading mobile app development company, helps you develop powerful and feature-rich mobile applications to streamline processes and accelerate your business.
+These days, Mobile apps are critical for modern businesses. Serviots Technology Private Limited, a globally leading mobile app development company, helps you develop powerful and feature-rich mobile applications to streamline processes and accelerate your business.
 
 **Why do Businesses need Mobile Applications?**
 
