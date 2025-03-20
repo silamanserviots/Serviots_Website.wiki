@@ -18,4 +18,4 @@ DevOps Services. We Offer:
 
 **Serviots** has an expert team who are prepared 24/7 to help you with anything regarding DevOps Services and Solution Consulting. You just [hire DevOps Expert Team](https://www.serviots.com/services/devops) from Serviots and fulfill your dream. 
 
-To learn more about us and our services, please visit [Serviots](https://www.serviots.com/).
+To learn more about Serviots, please visit [Serviots](https://www.serviots.com/).
