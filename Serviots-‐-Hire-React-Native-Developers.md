@@ -4,4 +4,4 @@ These days, every company, irrespective of their size, is looking for a React De
 
 But today, there is great news for all the startups and SMEs. **Serviots Technology**, a globally recognized company, headquartered in Dubai with an office in India, is offering you to develop your website using React at an affordable rate. You can [hire React Native Developers](https://www.serviots.com/hire-react-native-developers) from them to develop your website at an affordable rate. They also provide other services at affordable rates.
 
-To know more about **Serviots** and their services and the procedure of hiring, you can visit [Serviots](https://www.serviots.com/).
+To know more about **Serviots**, you can visit [Serviots](https://www.serviots.com/).
