@@ -4,4 +4,4 @@
 
 But from this moment, don't worry about the pricing. Serviots is a place where you can [hire ReactJs Developers](https://www.serviots.com/hire-reactjs-developers) for your startups and SMEs at an affordable price. **Serviots** is a globally recognized company headquartered in Dubai and has an office in India. 
 
-To learn more about Serviots and the procedure of hiring, you can visit [Serviots](https://www.serviots.com/).
+To learn more about Serviots, you can visit [Serviots](https://www.serviots.com/).
