@@ -1,4 +1,4 @@
-![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
+![Serviots Logo](https://www.serviots.com/serviots-brand-logo.svg)
 
 
 These days, every unicorn and giant enterprise is developing mobile apps for their customers, whether they're using Android or iOS. But there's a catch here: they're paying hefty salaries to develop and maintain them. 
