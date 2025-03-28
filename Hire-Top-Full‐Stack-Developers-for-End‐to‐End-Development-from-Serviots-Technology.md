@@ -1,4 +1,4 @@
-![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
+![Serviots Logo](https://www.serviots.com/serviots-brand-logo.svg)
 
 These days, every giant enterprise is looking for experienced Full-Stack Developers. 
 
