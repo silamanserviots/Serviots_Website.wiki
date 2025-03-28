@@ -1,4 +1,4 @@
-![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
+![Serviots Logo](https://www.serviots.com/serviots-brand-logo.svg)
 
 These days, everyone is looking for AI Developers who will create websites and integrate AI into the websites. But there's a catch. When a startup or SME reaches the expert AI Developers, then they shoot up their prices. As the new-age startups don't have surplus money, that's why they bury their idea in graves. But from this moment, startups don't need to worry about money. 
 [Serviots Technology ](https://www.serviots.com/) **comes into the market to help startups develop their dream AI-powered startups at just  per hour (below the industrial charge of $9 per hour).**
