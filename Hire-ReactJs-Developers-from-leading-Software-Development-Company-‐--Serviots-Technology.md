@@ -1,4 +1,4 @@
-![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
+![Serviots Logo](https://www.serviots.com/serviots-brand-logo.svg)
 
 **Do you know every well-known ReactJs Developers is charging skyrocketing prices for developing a website using ReactJs?**
 
