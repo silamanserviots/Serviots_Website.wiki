@@ -1,4 +1,4 @@
-![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
+![Serviots Logo](https://www.serviots.com/serviots-brand-logo.svg)
 
 In today's market, every company is focusing on strengthening their software. That's why giant enterprises are paying massive salaries to the software developers. But, startups and SMEs don't have that much money to invest in and strengthen their software. That's where **Serviots Technology** comes into the picture for helping startups and SMEs. 
 
