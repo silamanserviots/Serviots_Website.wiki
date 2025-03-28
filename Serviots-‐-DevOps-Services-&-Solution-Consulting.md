@@ -1,4 +1,4 @@
-![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
+![Serviots Logo](https://www.serviots.com/serviots-brand-logo.svg)
 
 At **Serviots Technology**, we understand that implementing effective DevOps practices is crucial for businesses of all sizes. Our team of experienced DevOps engineers provides comprehensive services designed to streamline your development and operations processes while keeping costs manageable.
 DevOps Services. We Offer:
